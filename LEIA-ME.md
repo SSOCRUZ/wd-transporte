@@ -4,7 +4,8 @@ Ramo `instagram` do repositório SSOCRUZ/wd-transporte (o site fica no ramo `mai
 
 ## Marca
 - Cores: azul-marinho #0E2A47, laranja #F26B1D, laranja escuro #B4470B, areia #F6F3EE, verde do WhatsApp #1F8A4C.
-- Fontes: Archivo (títulos 900) e Barlow Condensed 700 (rótulos em caixa alta). Instalar se faltarem.
+- Fontes: Archivo (títulos 900) e Barlow Condensed 700 (rótulos em caixa alta). Ficam em `fonts/` (licença OFL). Antes de gerar: `mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f`.
+- Dependências: `pip install playwright pillow --break-system-packages && python3 -m playwright install chromium` e ffmpeg.
 - Logo: três barras laranja inclinadas + "WD" itálico + "TRANSPORTE".
 - WhatsApp (62) 99386-2219 · Instagram @transportewd · site https://ssocruz.github.io/wd-transporte/
 
