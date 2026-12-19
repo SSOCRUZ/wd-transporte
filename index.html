@@ -151,4 +151,13 @@ a{color:#B4470B}a:hover{color:#0E2A47}
 </footer>
 
 </div>
+<script id="wd-origem">
+(function(){var s=new URLSearchParams(location.search).get('utm_source');if(!s)return;
+var tag=s==='google'?'Vi o anúncio no Google':(s==='meta'?'Vi o anúncio no Instagram/Facebook':'Vi o anúncio');
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
+var m=a.href.match(/^(https:\/\/wa\.me\/\d+)(?:\?text=(.*))?$/);if(!m)return;
+var t=m[2]?decodeURIComponent(m[2]):'Olá! Quero um orçamento de frete.';
+t=t.replace(/^Olá!\s*/,'').replace(/^Vi no site e\s*/,'');t=t.charAt(0).toLowerCase()+t.slice(1);
+a.href=m[1]+'?text='+encodeURIComponent('Olá! '+tag+' e '+t);});})();
+</script>
 </body></html>
