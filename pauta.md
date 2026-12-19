@@ -6,7 +6,7 @@ Marque a semana como feita depois de agendar. Não repetir tema já feito.
 
 | Semana | Carrossel | Reels | Situação |
 | --- | --- | --- | --- |
-| 01 | Comprou na OLX? 4 cuidados antes de buscar | Mudança pequena? Se cabe no baú, a WD leva | pronta, aguardando aprovação |
+| 01 | Comprou na OLX? 4 cuidados antes de buscar | Mudança pequena? Se cabe no baú, a WD leva | agendada (22/12 e 23/12) |
 | 02 | Checklist da mudança pequena: o que fazer na semana anterior | Como a carga viaja protegida no baú fechado | a fazer |
 | 03 | Quanto custa um frete? O que muda o preço (distância, volume, escada, horário) | Frete à noite e no fim de semana: atendimento 24 horas | a fazer |
 | 04 | Como embalar louças e objetos frágeis | Comprou na OLX? A WD busca em 3 passos | a fazer |
