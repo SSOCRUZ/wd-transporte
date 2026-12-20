@@ -1,0 +1,34 @@
+{
+ "nome": "carrossel-loucas",
+ "capa": {
+  "kicker": "VAI SE MUDAR?",
+  "titulo": "Louças e copos: 5 dicas para embalar",
+  "sub": "Separe papel, fita e caixas pequenas."
+ },
+ "dicas": [
+  {
+   "titulo": "Use caixas pequenas",
+   "texto": "Louça pesa. Caixa pequena e firme é mais fácil de carregar e tem menos risco de abrir embaixo."
+  },
+  {
+   "titulo": "Embrulhe peça por peça",
+   "texto": "Papel, pano de prato ou plástico-bolha em cada copo e prato. Nada de vidro encostando em vidro."
+  },
+  {
+   "titulo": "Pratos em pé, copos em cima",
+   "texto": "Coloque os pratos na vertical, lado a lado, no fundo. Copos e taças vão por cima, sem peso."
+  },
+  {
+   "titulo": "Preencha os vazios",
+   "texto": "Papel amassado ou toalhas nos espaços que sobrarem. Balance de leve: se mexer, falta enchimento."
+  },
+  {
+   "titulo": "Escreva FRÁGIL na caixa",
+   "texto": "Marque em cima e nas laterais, com o nome do cômodo. Avise na hora de carregar."
+  }
+ ],
+ "cta": {
+  "titulo": "Caixas prontas? Chame a WD.",
+  "texto": "Você embala, a gente leva em baú fechado. Goiânia, Aparecida, Senador Canedo e Trindade, 24 horas."
+ }
+}
