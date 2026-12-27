@@ -1,0 +1,30 @@
+{
+ "nome": "carrossel-orcamento",
+ "capa": {
+  "kicker": "QUANTO CUSTA UM FRETE?",
+  "titulo": "4 coisas que mudam o orçamento",
+  "sub": "Saber disso ajuda a pedir certo."
+ },
+ "dicas": [
+  {
+   "titulo": "Distância",
+   "texto": "De um bairro para o outro ou de uma cidade para outra: o trajeto entra na conta."
+  },
+  {
+   "titulo": "Volume da carga",
+   "texto": "Uma peça só ou a casa toda. Faça a lista do que vai e mande fotos dos itens maiores."
+  },
+  {
+   "titulo": "Acesso",
+   "texto": "Escada, elevador, rua estreita ou portaria longe da porta. Avise antes, nos dois endereços."
+  },
+  {
+   "titulo": "Dia e horário",
+   "texto": "Fim de mês e fim de semana enchem a agenda. Combine a data com antecedência."
+  }
+ ],
+ "cta": {
+  "titulo": "Mande tudo e peça o orçamento.",
+  "texto": "Lista, fotos e os dois endereços no WhatsApp. Goiânia, Aparecida, Senador Canedo e Trindade, 24 horas."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "nome": "carrossel-medidas",
+ "capa": {
+  "kicker": "MÓVEL NOVO CHEGANDO?",
+  "titulo": "4 medidas para tirar antes de ele chegar",
+  "sub": "Uma trena evita o sofá entalado na porta."
+ },
+ "dicas": [
+  {
+   "titulo": "Porta de entrada",
+   "texto": "Meça largura e altura com a porta aberta. Lembre do batente e da maçaneta."
+  },
+  {
+   "titulo": "Corredor e curvas",
+   "texto": "Corredor estreito com curva é onde o móvel trava. Meça a largura no ponto mais apertado."
+  },
+  {
+   "titulo": "Escada",
+   "texto": "Veja a largura, a altura do teto e se tem patamar para virar o móvel."
+  },
+  {
+   "titulo": "Elevador",
+   "texto": "Meça porta, fundo e altura da cabine. Sofá e colchão podem precisar ir pela escada."
+  }
+ ],
+ "cta": {
+  "titulo": "Mediu e cabe? A WD leva.",
+  "texto": "Frete em baú fechado em Goiânia, Aparecida, Senador Canedo e Trindade, 24 horas."
+ }
+}
