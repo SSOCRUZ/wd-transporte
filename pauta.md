@@ -28,9 +28,9 @@ Regras de conteúdo: dicas são conselhos para o cliente, não serviços prometi
 | # | Tema | Situação |
 | --- | --- | --- |
 | C1 | Comprou na OLX? 4 cuidados antes de buscar | agendado 22/12 |
-| C2 | Como embalar louças e objetos frágeis | a fazer |
-| C3 | Quanto custa um frete? O que muda o preço (distância, volume, escada, horário) | a fazer |
-| C4 | Móvel novo chegando? Meça porta, escada e elevador antes | a fazer |
+| C2 | Como embalar louças e objetos frágeis | a fazer (pronto em semanas/2026-12-29, não saiu em 29/12) |
+| C3 | Quanto custa um frete? O que muda o preço (distância, volume, escada, horário) | agendado 05/01 |
+| C4 | Móvel novo chegando? Meça porta, escada e elevador antes | agendado 08/01 |
 | C5 | Mudança de quitinete: o que cabe numa viagem | a fazer |
 | C6 | 5 erros que encarecem a mudança | a fazer |
 | C7 | Frete de geladeira: cuidados antes e depois (seguir o manual do fabricante) | a fazer |
@@ -45,11 +45,11 @@ Regras de conteúdo: dicas são conselhos para o cliente, não serviços prometi
 | # | Tema | Situação |
 | --- | --- | --- |
 | R1 | Mudança pequena? Se cabe no baú, a WD leva | agendado 23/12 |
-| R2 | Como a carga viaja protegida no baú fechado | a fazer |
-| R3 | Lojista? A WD entrega a mercadoria para o seu cliente | a fazer |
+| R2 | Como a carga viaja protegida no baú fechado | agendado 30/12 |
+| R3 | Lojista? A WD entrega a mercadoria para o seu cliente | agendado 03/01 |
 | R4 | Comprou na OLX? A WD busca em 3 passos | a fazer |
-| R5 | Onde atendemos: Goiânia, Aparecida, Senador Canedo e Trindade | a fazer |
-| R6 | Antes de pedir o frete, mande estas 4 informações | a fazer |
+| R5 | Onde atendemos: Goiânia, Aparecida, Senador Canedo e Trindade | agendado 06/01 |
+| R6 | Antes de pedir o frete, mande estas 4 informações | agendado 10/01 |
 | R7 | Baú fechado x caçamba aberta | a fazer |
 | R8 | Comprou na loja e ela não entrega? A WD busca | a fazer |
 | R9 | Pedido em 3 passos pelo WhatsApp | a fazer |
@@ -62,13 +62,13 @@ Regras de conteúdo: dicas são conselhos para o cliente, não serviços prometi
 | # | Tema | Estilo sugerido | Situação |
 | --- | --- | --- | --- |
 | P1 | Fim de semana também tem frete: atendimento 24 horas | escuro | 19/12 |
-| P2 | Ano novo, casa nova? Combine o frete da sua mudança pequena (usar em 1º/1) | escuro | a fazer |
-| P3 | Uma geladeira, um sofá, uma cama: frete de uma peça só também | foto | a fazer |
-| P4 | Dica rápida: fotografe os móveis antes do frete | claro | a fazer |
-| P5 | Comprou no Marketplace? A WD busca na casa do vendedor | foto | a fazer |
-| P6 | Dica rápida: proteja quinas e tampos com cobertor ou papelão | claro | a fazer |
-| P7 | Em Aparecida de Goiânia? A WD atende 24 horas | escuro | a fazer |
-| P8 | Dica rápida: esvazie as gavetas antes do frete | claro | a fazer |
+| P2 | Ano novo, casa nova? Combine o frete da sua mudança pequena (usar em 1º/1) | escuro | agendado 01/01 |
+| P3 | Uma geladeira, um sofá, uma cama: frete de uma peça só também | foto | agendado 31/12 |
+| P4 | Dica rápida: fotografe os móveis antes do frete | claro | agendado 02/01 |
+| P5 | Comprou no Marketplace? A WD busca na casa do vendedor | foto | agendado 04/01 |
+| P6 | Dica rápida: proteja quinas e tampos com cobertor ou papelão | claro | agendado 07/01 |
+| P7 | Em Aparecida de Goiânia? A WD atende 24 horas | escuro | agendado 09/01 |
+| P8 | Dica rápida: esvazie as gavetas antes do frete | claro | agendado 11/01 |
 | P9 | Em Senador Canedo? Frete para Goiânia e região | escuro | a fazer |
 | P10 | Dica rápida: separe parafusos em saquinhos com nome da peça | claro | a fazer |
 | P11 | Em Trindade? Frete em baú fechado | foto | a fazer |
